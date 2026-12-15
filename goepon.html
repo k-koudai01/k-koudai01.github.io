@@ -42,11 +42,17 @@
                 <p><strong>提案内容：</strong>世界観やキャラクターの魅力を高めるため、主人公「ゴエポン」の<br>3Dモデルや動きのあるタイトルロゴを取り入れたタイトル画面を提案・<br>実装しました。</p>
                 <img src="Title_Bound.gif" alt="タイトルロゴのバウンド演出" class="appeal-gif">
                 <p><strong>こだわった箇所：</strong>タイトルロゴの落下演出では、重力加速度と反発係数を用いた<br>バウンド処理を実装しました。着地時に自然な跳ね返りを加えることで、<br>ポップな世界観を表現しています。</p>
+                <h2>タイトルのコードはこちらから</h2>
+                <a href="https://github.com/uh41/Goepon/blob/main/Game/Game/source/modetitle.cpp" class="btn" target="_blank" rel="noopener">タイトルのコードを見る</a>
+
 
                 <h3>2. ふすま演出</h3>
                 <p><strong>提案内容：</strong>OPシナリオが漫画風の表現であったため、劇の開幕のような始まり方にすることで世界観がより高まると考え、ゲーム内のふすまを用いた画面遷移演出を<br>提案・実装しました。</p>
                 <img src="Husuma_Cinematic_ver1.0.gif" alt="ふすま演出" class="appeal-gif">
                 <p><strong>こだわった箇所：</strong>ふすまの開閉速度にイージングを活用し、「閉まる時は素早く、<br>開く時はゆっくり」と緩急をつけることで、物語が幕を開けるような臨場感を表現しました。</p>
+                <h2>ふすま演出のコードはこちらから</h2>
+                <a href="https://github.com/uh41/Goepon/blob/main/Game/Game/source/modetitle.cpp" class="btn" target="_blank" rel="noopener">ふすま演出コード(363行目)を見る</a>
+
 
                 <h3>3. ゲームメインのカメラ演出</h3>
                 <p><strong>提案内容：</strong>ゲームの進行状況に合わせたカメラ演出を導入することで、プレイヤーの臨場感や達成感がより高まると考え、提案・実装しました。</p>
@@ -64,25 +70,36 @@
                         <video src="Camera_GameClear_ver1.0.mp4" autoplay loop muted playsinline></video>
                         <figcaption class="media-caption">ゴールクリア演出</figcaption>
                     </figure>
+                    <h2>演出カメラ関連のコードはこちらから</h2>
+
+                    <div class="link-buttons">
+                        <a href="https://github.com/uh41/Goepon/blob/main/Game/Game/source/CinematicCamera.cpp" class="btn" target="_blank" rel="noopener">演出カメラのコードを見る</a>
+                        <a href="https://github.com/uh41/Goepon/blob/main/Game/Game/source/ModeGameCinematicCamera.cpp" class="btn" target="_blank" rel="noopener">ゲーム内のカメラ演出コードを見る</a>
+                    </div>
                 </div>
-                        
+
                 <p><strong>実装したカメラ演出</strong></p>
                 <ul>
                     <li><strong>イントロ演出：</strong>ステージ開始時にゴエポンへズームするカメラ演出を入れ、操作対象を直感的に伝えつつ、モデルの魅力を引き立てました。さらにUIを表示させて、目的を自然に把握できる<br>役割を持たせています。</li>
-                    <li><strong>宝箱開封演出：</strong>宝箱の開錠時にカメラを寄せ、視界を狭めることで緊張感を高める演出。</li> 
+                    <li><strong>宝箱開封演出：</strong>宝箱の開錠時にカメラを寄せ、視界を狭めることで緊張感を高める演出。</li>
                     <li><strong>ゴールクリア演出：</strong>クリア時にキャラクターを引き立たせるカメラアングルに切り替え、達成感を演出。</li>
                 </ul>
                 <p><strong>こだわった箇所：</strong>すべてのカメラ演出において、ゲームの世界観に合わせた<br>イージング関数を作成・導入しました。数式の理解に苦戦する部分もありましたが、講師の方への相談や参考サイトでの検証を重ねることで、納得のいく処理を<br>作り上げることができました。</p>
 
-                <h3>4. UI全般の実装と操作感向上の提案</h3>
+                <h3>4. UIで操作感向上の提案</h3>
                 <p><strong>提案内容：</strong>UIを単に表示するだけでなく、ボタン選択・決定時に反応を返すことで操作感が向上すると考え、提案・実装いたしました。</p>
 
                 <figure class="image-container">
                     <img src="UI_Pushing.gif" alt="UIのボタン押し込み演出" class="appeal-gif">
                     <figcaption class="media-caption">ボタン押下時の視視覚フィードバック（画像のリアルタイム切り替え）</figcaption>
                 </figure>
-                
+
                 <p><strong>こだわった箇所：</strong>ボタンを押した瞬間に画像を即座に切り替え、押し込まれた状態を表示する仕組みを実装しました。入力に対してズレなく確実に画像が切り替わるレスポンスを意識したことで、直感的で気持ちの良い操作感を実現できました。</p>
+                <h2>担当したUIのコードはこちらから</h2>
+                <div class="link-buttons">
+                    <a href=" https://github.com/uh41/Goepon/blob/main/Game/Game/source/henshinui.cpp" class="btn" target="_blank" rel="noopener">こだわったUIコードを見る</a>
+                </div>
+
             </article>
 
             <!-- 【2】その他に実装したもの -->
@@ -95,12 +112,18 @@
                 <div class="image-container">
                     <img src="GameLoop.png" alt="リトライ時のUIおよび内部パラメータ初期化の比較" class="portfolio-img">
                 </div>
-                
+
                 <p><strong>こだわった箇所：</strong></p>
                 <ul>
                     <li>リトライ時に内部パラメータやUI表示を確実に初期化し、進行不能や表示バグを防止</li>
                     <li>シーン遷移時のメモリリークを防ぐため、演出カメラやサウンド等のリソース安全破棄を徹底</li>
                 </ul>
+
+                <h2>ゲームループ関連のコードはこちらから</h2>
+                <div class="link-buttons">
+                    <a href=" https://github.com/uh41/Goepon/blob/main/Game/Game/source/ModeGameClear.cpp" class="btn" target="_blank" rel="noopener">ゲームクリアのコードを見る</a>
+                    <a href=" https://github.com/uh41/Goepon/blob/main/Game/Game/source/ModeGameOver.cpp" class="btn" target="_blank" rel="noopener">ゲームオーバーのコードを見る</a>
+                </div>
 
                 <h3>2. シナリオ</h3>
                 <p><strong>実装内容：</strong>漫画風のシナリオ演出システムを構築しました。</p>
@@ -114,10 +137,15 @@
                     <li>画像リソースと割り当てSEをリストで管理する設計にしました。これにより、シナリオのコマ数が増減した場合でも全体のフェード演出・ページ送り・サウンド制御ロジックを修正すること<br>なく柔軟に対応可能です。</li>
                 </ul>
 
+                <h2>シナリオのコードはこちらから</h2>
+                <div class="link-buttons">
+                    <a href="https://github.com/uh41/Goepon/blob/main/Game/Game/source/modeopscenario.cpp" class="btn" target="_blank" rel="noopener">シナリオのコードを見る</a>
+                </div>
+
                 <h3>3. ギミック</h3>
                 <p><strong>実装内容：</strong>宝箱や、巻物などのギミックシステムの構築をしました。</p>
 
-                <div class="gimmick-grid">
+                <div class="two-column-grid">
                     <figure class="media-item">
                         <video src="Otakara.mp4" autoplay loop muted playsinline></video>
                         <figcaption class="media-caption">宝箱</figcaption>
@@ -139,6 +167,13 @@
                         宝箱のベースと長押しによる開錠を設計しました。さらにモデルのメッシュ判定と<br>角度補正テーブルを用いて、宝箱に当たった時のめり込みやスタックを防止する位置補正<br>ロジックを実装しました。
                     </li>
                 </ul>
+
+                <h2>ギミックのコードはこちらから</h2>
+                <div class="link-buttons">
+                    <a href="https://github.com/uh41/Goepon/blob/main/Game/Game/source/TreasureBase.cpp" class="btn" target="_blank" rel="noopener">宝箱のBaseコードを見る</a>
+                    <a href="https://github.com/uh41/Goepon/blob/main/Game/Game/source/Makimono.cpp" class="btn" target="_blank" rel="noopener">巻物のコードを見る</a>
+                </div>
+
             </article>
 
         </section>
