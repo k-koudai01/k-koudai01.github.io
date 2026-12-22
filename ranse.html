@@ -51,12 +51,19 @@
                             障害物を回避して最短距離でプレイヤーを追跡する処理を実装しました。
                             当時「最短距離探索」はまだ習っておらず、理想の敵AIを実現するために講師の方へ相談し、アドバイスをもとに実装しました。<br>
                             プレイヤーを動くゴールとし、当たり判定があるマップチップの判定調整を重ねることで、スムーズな追跡処理を完成することができました。
-                        </p>   
-                    </li>  
+                        </p>
+                    </li>
                     <li>
                         <strong>全体警戒システム</strong>
                         <p>当初は「発見した敵のみが追従する」仕様でしたが、ステルスゲームとしての緊張感を高めるため、自身でアイデアを提案・実装しました。一匹でもプレイヤーを発見すると、画面内の全敵へ即座に警戒状態が共有され、一斉に追跡を開始する仕組みへ昇華させました。</p>
                     </li>
+
+                    <h2>敵AIに関するコードはこちらから</h2>
+                    <div class="link-buttons">
+                        <a href="https://github.com/k-koudai01/ranse-kenbunki/blob/main/%E4%B9%B1%E4%B8%96%E8%A6%8B%E8%81%9E%E8%A8%98%EF%BD%9E%E3%82%BD%E3%83%BC%E3%82%B9%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%EF%BD%9E/souce/mapdata.cpp#L1482C4-L1570" class="btn" target="_blank" rel="noopener">判定マップのコード</a>
+                        <a href="https://github.com/k-koudai01/ranse-kenbunki/blob/main/%E4%B9%B1%E4%B8%96%E8%A6%8B%E8%81%9E%E8%A8%98%EF%BD%9E%E3%82%BD%E3%83%BC%E3%82%B9%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%EF%BD%9E/souce/EnemyKansu.cpp#L680C1-L755C1" class="btn" target="_blank" rel="noopener">敵AIのコード</a>
+                    </div>
+
                 </ul>
 
                 <h3 class="detail-h3">2. タイトル画面</h3>
@@ -67,7 +74,7 @@
                         <p>
                             当初の仕様にはありませんでしたが、和風ゲームとしての世界観やクオリティを向上させるため、桜が舞う演出を追加実装しました。<br>
                             1000枚の花びらをスムーズに描画できるようオブジェクトプールを利用し、メモリ負荷を抑えつつ乱数処理によって風や揺らぎのある自然な舞い落ち方を表現しました。
-                        </p>   
+                        </p>
                     </li>
                     <li>
                         <strong>タイトルコールのランダム再生システム</strong>
@@ -76,9 +83,15 @@
                             作品の世界観やキャラクターの魅力を引き立てると同時に、タイトル遷移時の音声リソースの読み込みと解放を安全に行う設計にこだわりました。
                         </p>
                     </li>
+
+                    <h2>タイトルに関連するコードはこちらから</h2>
+                    <div class="link-buttons">
+                        <a href="https://github.com/k-koudai01/ranse-kenbunki/blob/main/%E4%B9%B1%E4%B8%96%E8%A6%8B%E8%81%9E%E8%A8%98%EF%BD%9E%E3%82%BD%E3%83%BC%E3%82%B9%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%EF%BD%9E/souce/SakuraEffect.cpp" class="btn" target="_blank" rel="noopener">桜パーティクルのコード</a>
+                        <a href="https://github.com/k-koudai01/ranse-kenbunki/blob/main/%E4%B9%B1%E4%B8%96%E8%A6%8B%E8%81%9E%E8%A8%98%EF%BD%9E%E3%82%BD%E3%83%BC%E3%82%B9%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%EF%BD%9E/souce/scenegametitle.cpp" class="btn" target="_blank" rel="noopener">タイトルクラスのコード</a>
+                    </div>
                 </ul>    
 
-                <h3 class="detail-h3">3. Tiledを活用したレベルデザイン</h3>
+                <!--<h3 class="detail-h3">3. Tiledを活用したレベルデザイン</h3>
                 <div class="two-column-grid">
                     <figure class="media-item">
                         <img src="tiled_ranse.png" alt="Tiledでの設定画面">
@@ -88,9 +101,9 @@
                         <img src="game_ranse.png" alt="実際のゲーム画面">
                         <figcaption class="media-caption">実際のゲーム画面</figcaption>
                     </figure>
-                </div>
+                </div>-->
                 
-                <ul>  
+                <!--<ul>  
                     <li>
                         <strong>ステージごとの見た目・配置制御</strong>
                         <p>プレイヤーのタイプやオブジェクト初期位置をTiledで指定することで、ステージ設計をプランナーの方でもできる仕組みを構築しました。</p>
@@ -99,9 +112,9 @@
                         <strong>イベントボックス</strong>
                         <p>特定エリアへの進入でシナリオや会話イベントが発生する「イベントボックス」を構築しました。Tiled上で領域の大きさや位置を配置・調整できるようにしました。</p>
                     </li>
-                </ul>
+                </ul>-->
 
-                <h3 class="detail-h3">4. マップチップを活用したギミック制御</h3>
+                <h3 class="detail-h3">3. マップチップを活用したギミック制御</h3>
                 <img src="ranse_Sneeku.gif" alt="隠れマップチップ" class="appeal-gif">
                 <ul>
                     <li>
@@ -112,8 +125,14 @@
                         <strong>高い拡張性の確保</strong>
                         <p>
                             新しいギミックを追加する際にも、既存の処理を書き換えることなく新しいタイプIDと判定を追加するだけで簡単に拡張できる設計にしました。
-                        </p>   
-                    </li>  
+                        </p>
+                    </li>
+
+                    <h2>ギミックのコードはこちらから</h2>
+                    <div class="link-buttons">
+                        <a href="https://github.com/k-koudai01/ranse-kenbunki/blob/main/%E4%B9%B1%E4%B8%96%E8%A6%8B%E8%81%9E%E8%A8%98%EF%BD%9E%E3%82%BD%E3%83%BC%E3%82%B9%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%EF%BD%9E/souce/mapdata.cpp#L1412-L1480" class="btn" target="_blank" rel="noopener">ギミックのコード</a>
+                    </div>
+
                 </ul>
             </article>
 
